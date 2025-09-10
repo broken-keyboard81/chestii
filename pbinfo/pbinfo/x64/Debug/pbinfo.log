@@ -1,0 +1,3 @@
+﻿  pbinfo.cpp
+C:\Users\Andrei\Desktop\C++\pbinfo\pbinfo.cpp(96,16): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  pbinfo.vcxproj -> C:\Users\Andrei\Desktop\C++\pbinfo\x64\Debug\pbinfo.exe
